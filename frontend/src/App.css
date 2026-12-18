@@ -1,0 +1,266 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', Arial, sans-serif;
+  background: linear-gradient(135deg, #eef2ff, #f8faff);
+  min-height: 100vh;
+  color: #252b42;
+}
+
+.container {
+  max-width: 1050px;
+  margin: 40px auto;
+  padding: 35px;
+  background: white;
+  border-radius: 22px;
+  box-shadow: 0 15px 45px rgba(49, 55, 110, 0.10);
+}
+
+.header {
+  text-align: center;
+  padding: 15px 0 25px;
+}
+
+.header h1 {
+  font-size: 40px;
+  font-weight: 800;
+  color: #5145cd;
+  margin-bottom: 12px;
+}
+
+.header p {
+  color: #777f95;
+  font-size: 15px;
+}
+
+h2 {
+  font-size: 21px;
+  color: #343b65;
+  margin-bottom: 18px;
+}
+
+.stats-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin: 25px 0 35px;
+}
+
+.stat-card {
+  padding: 23px 15px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+.stat-card span {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.stat-card h2 {
+  font-size: 32px;
+  margin: 12px 0 0;
+}
+
+.stat-card.total {
+  background: #e9e7ff;
+  color: #5145cd;
+}
+
+.stat-card.pending {
+  background: #fff0d6;
+  color: #b77912;
+}
+
+.stat-card.progress {
+  background: #e0ecff;
+  color: #2860b5;
+}
+
+.stat-card.completed {
+  background: #dcf8e8;
+  color: #18834b;
+}
+
+.form-section,
+.search-section {
+  margin-bottom: 30px;
+}
+
+input {
+  display: block;
+  width: 100%;
+  padding: 15px 17px;
+  margin-bottom: 15px;
+  border: 1px solid #e0e4f0;
+  border-radius: 11px;
+  background: #fafbff;
+  color: #252b42;
+  font-size: 15px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #6758df;
+  background: white;
+  box-shadow: 0 0 0 4px rgba(103, 88, 223, 0.10);
+}
+
+input::placeholder {
+  color: #a0a5b5;
+}
+
+button {
+  padding: 12px 21px;
+  margin: 5px 7px 5px 0;
+  border: none;
+  border-radius: 9px;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  transform: translateY(-2px);
+}
+
+.add-btn {
+  background: linear-gradient(135deg, #6758df, #493bc0);
+}
+
+.cancel-btn {
+  background: #85899b;
+}
+
+.task-card {
+  padding: 23px;
+  margin-bottom: 17px;
+  background: #fff;
+  border: 1px solid #e9eaf4;
+  border-left: 5px solid #6758df;
+  border-radius: 14px;
+  box-shadow: 0 5px 16px rgba(50, 55, 100, 0.06);
+  transition: 0.2s;
+}
+
+.task-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 9px 22px rgba(50, 55, 100, 0.10);
+}
+
+.task-card h3 {
+  font-size: 19px;
+  color: #343b65;
+  margin-bottom: 10px;
+}
+
+.task-card p {
+  color: #747b91;
+  font-size: 14px;
+  margin: 10px 0;
+  line-height: 1.5;
+}
+
+.status-badge {
+  display: inline-block;
+  width: fit-content;
+  padding: 8px 14px;
+  border-radius: 30px;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.status-badge.pending {
+  background: #fff1d6;
+  color: #b77912;
+}
+
+.status-badge.in-progress {
+  background: #e0ecff;
+  color: #2860b5;
+}
+
+.status-badge.completed {
+  background: #dcf8e8;
+  color: #18834b;
+}
+
+.task-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.task-actions select {
+  padding: 10px 13px;
+  border: 1px solid #e0e4f0;
+  border-radius: 8px;
+  background: #f8f9ff;
+  color: #343b65;
+  font-size: 14px;
+}
+
+.edit-btn {
+  background: #4775d1;
+}
+
+.delete-btn {
+  background: #e34d65;
+}
+
+.delete-btn:hover {
+  background: #c93650;
+}
+
+.empty-message {
+  padding: 25px;
+  text-align: center;
+  color: #85899b;
+  background: #f8f9ff;
+  border-radius: 12px;
+}
+
+footer {
+  margin-top: 35px;
+  padding-top: 20px;
+  border-top: 1px solid #eceef5;
+  text-align: center;
+  color: #9298aa;
+  font-size: 13px;
+}
+
+@media (max-width: 750px) {
+  .container {
+    margin: 15px;
+    padding: 22px;
+  }
+
+  .stats-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .header h1 {
+    font-size: 30px;
+  }
+}
+
+@media (max-width: 450px) {
+  .stats-container {
+    grid-template-columns: 1fr;
+  }
+
+  .container {
+    padding: 17px;
+  }
+}
